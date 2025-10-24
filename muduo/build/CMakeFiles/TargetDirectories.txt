@@ -1,0 +1,3 @@
+/home/xyz/cppcode/mudou/build/CMakeFiles/server.dir
+/home/xyz/cppcode/mudou/build/CMakeFiles/edit_cache.dir
+/home/xyz/cppcode/mudou/build/CMakeFiles/rebuild_cache.dir
